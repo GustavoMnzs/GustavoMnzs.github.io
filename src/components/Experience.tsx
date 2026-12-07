@@ -16,8 +16,8 @@ const experiences = [
   {
     company: "Gálata",
     role: "Engenheiro Líder de Suporte",
-    period: "abr/2025 - atual",
-    current: true,
+    period: "abr/2025 - nov/2026",
+    current: false,
     description: [
       "Liderança da operação de suporte técnico corporativo",
       "Atuação técnica em migrações complexas de sistemas",
@@ -104,13 +104,23 @@ const Experience = () => {
                 <h3 className="text-base font-semibold text-foreground">Formação</h3>
                 <div className="grid sm:grid-cols-2 gap-4 mt-4">
                   <div className="rounded-xl bg-white/[0.03] border border-white/[0.06] p-4">
+                    <p className="text-sm font-medium text-foreground">MBA em Inteligência Artificial, Gestão e Negócios</p>
+                    <p className="text-sm text-muted-foreground mt-1">Gran Faculdade</p>
+                    <p className="text-xs text-primary mono mt-3">Em andamento · Previsão: fev/2027</p>
+                  </div>
+                  <div className="rounded-xl bg-white/[0.03] border border-white/[0.06] p-4">
+                    <p className="text-sm font-medium text-foreground">MBA em Marketing e Comunicação Digital</p>
+                    <p className="text-sm text-muted-foreground mt-1">Gran Faculdade</p>
+                    <p className="text-xs text-primary mono mt-3">Em andamento · Previsão: fev/2027</p>
+                  </div>
+                  <div className="rounded-xl bg-white/[0.03] border border-white/[0.06] p-4">
                     <p className="text-sm font-medium text-foreground">Análise e Desenvolvimento de Sistemas (ADS)</p>
                     <p className="text-sm text-muted-foreground mt-1">Universidade Católica de Brasília</p>
                     <p className="text-xs text-primary mono mt-3">Concluído em dez/2022</p>
                   </div>
                   <div className="rounded-xl bg-white/[0.03] border border-white/[0.06] p-4">
                     <p className="text-sm font-medium text-foreground">Desenvolvimento Web Completo</p>
-                    <p className="text-sm text-muted-foreground mt-1">Carga horária: 114,5h</p>
+                    <p className="text-sm text-muted-foreground mt-1">Udemy · 114,5h</p>
                     <p className="text-xs text-primary mono mt-3">Concluído em dez/2022</p>
                   </div>
                 </div>
