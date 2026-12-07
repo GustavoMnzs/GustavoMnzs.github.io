@@ -11,6 +11,7 @@ export interface ProjectData {
   stack: string[];
   tags: string[];
   hasPreview: boolean;
+  personal?: boolean;
 }
 
 export const allProjects: ProjectData[] = [
@@ -31,6 +32,7 @@ export const allProjects: ProjectData[] = [
     stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "LLMs", "Agentes de IA"],
     tags: ["HealthTech", "LLMs", "Agentes de IA"],
     hasPreview: true,
+    personal: true,
   },
   {
     slug: "atlasbase",

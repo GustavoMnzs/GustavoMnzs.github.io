@@ -83,6 +83,11 @@ const ProjectPage = () => {
                   <span className="px-3 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-medium mono">
                     {project.role}
                   </span>
+                  {project.personal && (
+                    <span className="px-3 py-1.5 rounded-full bg-white/[0.06] border border-white/[0.12] text-foreground/80 text-xs font-medium mono">
+                      Projeto pessoal
+                    </span>
+                  )}
                   {project.tags.map((tag) => (
                     <span key={tag} className="px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.06] text-muted-foreground text-xs mono">
                       {tag}

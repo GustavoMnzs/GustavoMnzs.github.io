@@ -128,7 +128,10 @@ const Projects = () => {
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold text-foreground">{featuredProject.name}</h3>
-                  <span className="text-sm text-primary font-medium mono">{featuredProject.role}</span>
+                  <div className="flex items-center gap-2 flex-wrap mt-1">
+                    <span className="text-sm text-primary font-medium mono">{featuredProject.role}</span>
+                    <span className="px-2 py-0.5 rounded-full bg-white/[0.06] border border-white/[0.12] text-foreground/70 text-[10px] font-medium mono uppercase tracking-wider">Projeto pessoal</span>
+                  </div>
                 </div>
               </div>
               <p className="text-muted-foreground leading-relaxed max-w-2xl mb-6">{featuredProject.description}</p>
